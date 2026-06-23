@@ -1,0 +1,439 @@
+{
+  "name": "Royalty-Free Music Library",
+  "version": "1.0",
+  "source": "Mixkit",
+  "license": "Mixkit Free License (commercial use, no attribution)",
+  "total_tracks": 60,
+  "categories": {
+    "corporate-tech": [
+      {
+        "id": "105",
+        "filename": "105.mp3",
+        "category": "corporate-tech",
+        "size_mb": 4.3,
+        "duration_s": 132.9
+      },
+      {
+        "id": "113",
+        "filename": "113.mp3",
+        "category": "corporate-tech",
+        "size_mb": 4.3,
+        "duration_s": 135.6
+      },
+      {
+        "id": "114",
+        "filename": "114.mp3",
+        "category": "corporate-tech",
+        "size_mb": 5.9,
+        "duration_s": 184.8
+      },
+      {
+        "id": "1167",
+        "filename": "1167.mp3",
+        "category": "corporate-tech",
+        "size_mb": 3.0,
+        "duration_s": 95.1
+      },
+      {
+        "id": "122",
+        "filename": "122.mp3",
+        "category": "corporate-tech",
+        "size_mb": 4.1,
+        "duration_s": 129.2
+      },
+      {
+        "id": "124",
+        "filename": "124.mp3",
+        "category": "corporate-tech",
+        "size_mb": 4.3,
+        "duration_s": 133.8
+      },
+      {
+        "id": "132",
+        "filename": "132.mp3",
+        "category": "corporate-tech",
+        "size_mb": 4.1,
+        "duration_s": 127.2
+      },
+      {
+        "id": "134",
+        "filename": "134.mp3",
+        "category": "corporate-tech",
+        "size_mb": 3.9,
+        "duration_s": 122.5
+      },
+      {
+        "id": "136",
+        "filename": "136.mp3",
+        "category": "corporate-tech",
+        "size_mb": 2.9,
+        "duration_s": 90.5
+      },
+      {
+        "id": "137",
+        "filename": "137.mp3",
+        "category": "corporate-tech",
+        "size_mb": 3.3,
+        "duration_s": 104.4
+      },
+      {
+        "id": "140",
+        "filename": "140.mp3",
+        "category": "corporate-tech",
+        "size_mb": 3.2,
+        "duration_s": 99.7
+      },
+      {
+        "id": "157",
+        "filename": "157.mp3",
+        "category": "corporate-tech",
+        "size_mb": 2.9,
+        "duration_s": 91.2
+      }
+    ],
+    "ambient-calm": [
+      {
+        "id": "1028",
+        "filename": "1028.mp3",
+        "category": "ambient-calm",
+        "size_mb": 6.0,
+        "duration_s": 188.2
+      },
+      {
+        "id": "1081",
+        "filename": "1081.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.3,
+        "duration_s": 104.0
+      },
+      {
+        "id": "109",
+        "filename": "109.mp3",
+        "category": "ambient-calm",
+        "size_mb": 4.7,
+        "duration_s": 147.0
+      },
+      {
+        "id": "127",
+        "filename": "127.mp3",
+        "category": "ambient-calm",
+        "size_mb": 4.3,
+        "duration_s": 133.8
+      },
+      {
+        "id": "135",
+        "filename": "135.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.8,
+        "duration_s": 119.2
+      },
+      {
+        "id": "138",
+        "filename": "138.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.3,
+        "duration_s": 104.0
+      },
+      {
+        "id": "139",
+        "filename": "139.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.6,
+        "duration_s": 113.2
+      },
+      {
+        "id": "147",
+        "filename": "147.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.3,
+        "duration_s": 104.0
+      },
+      {
+        "id": "148",
+        "filename": "148.mp3",
+        "category": "ambient-calm",
+        "size_mb": 4.8,
+        "duration_s": 150.9
+      },
+      {
+        "id": "156",
+        "filename": "156.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.3,
+        "duration_s": 102.6
+      },
+      {
+        "id": "16",
+        "filename": "16.mp3",
+        "category": "ambient-calm",
+        "size_mb": 4.0,
+        "duration_s": 124.7
+      },
+      {
+        "id": "169",
+        "filename": "169.mp3",
+        "category": "ambient-calm",
+        "size_mb": 3.6,
+        "duration_s": 113.5
+      }
+    ],
+    "upbeat-energetic": [
+      {
+        "id": "1000",
+        "filename": "1000.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.5,
+        "duration_s": 109.8
+      },
+      {
+        "id": "1001",
+        "filename": "1001.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 4.1,
+        "duration_s": 127.5
+      },
+      {
+        "id": "1026",
+        "filename": "1026.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.0,
+        "duration_s": 95.1
+      },
+      {
+        "id": "1052",
+        "filename": "1052.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.0,
+        "duration_s": 95.1
+      },
+      {
+        "id": "1057",
+        "filename": "1057.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.2,
+        "duration_s": 99.6
+      },
+      {
+        "id": "1063",
+        "filename": "1063.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.4,
+        "duration_s": 105.5
+      },
+      {
+        "id": "1069",
+        "filename": "1069.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 4.1,
+        "duration_s": 129.3
+      },
+      {
+        "id": "1072",
+        "filename": "1072.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 5.1,
+        "duration_s": 159.5
+      },
+      {
+        "id": "1076",
+        "filename": "1076.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.1,
+        "duration_s": 96.6
+      },
+      {
+        "id": "1084",
+        "filename": "1084.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.7,
+        "duration_s": 114.5
+      },
+      {
+        "id": "11",
+        "filename": "11.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 5.7,
+        "duration_s": 178.9
+      },
+      {
+        "id": "1140",
+        "filename": "1140.mp3",
+        "category": "upbeat-energetic",
+        "size_mb": 3.1,
+        "duration_s": 98.1
+      }
+    ],
+    "piano-acoustic": [
+      {
+        "id": "1183",
+        "filename": "1183.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 4.3,
+        "duration_s": 135.2
+      },
+      {
+        "id": "13",
+        "filename": "13.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 4.4,
+        "duration_s": 138.8
+      },
+      {
+        "id": "184",
+        "filename": "184.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 7.4,
+        "duration_s": 229.8
+      },
+      {
+        "id": "200",
+        "filename": "200.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 4.6,
+        "duration_s": 143.2
+      },
+      {
+        "id": "22",
+        "filename": "22.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 6.4,
+        "duration_s": 198.9
+      },
+      {
+        "id": "25",
+        "filename": "25.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 4.8,
+        "duration_s": 149.8
+      },
+      {
+        "id": "288",
+        "filename": "288.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 3.2,
+        "duration_s": 100.3
+      },
+      {
+        "id": "3",
+        "filename": "3.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 4.5,
+        "duration_s": 142.1
+      },
+      {
+        "id": "31",
+        "filename": "31.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 3.5,
+        "duration_s": 110.4
+      },
+      {
+        "id": "32",
+        "filename": "32.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 3.3,
+        "duration_s": 102.2
+      },
+      {
+        "id": "322",
+        "filename": "322.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 3.9,
+        "duration_s": 121.2
+      },
+      {
+        "id": "350",
+        "filename": "350.mp3",
+        "category": "piano-acoustic",
+        "size_mb": 2.4,
+        "duration_s": 73.6
+      }
+    ],
+    "cinematic-epic": [
+      {
+        "id": "100",
+        "filename": "100.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.0,
+        "duration_s": 93.8
+      },
+      {
+        "id": "168",
+        "filename": "168.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 4.5,
+        "duration_s": 142.0
+      },
+      {
+        "id": "177",
+        "filename": "177.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 4.7,
+        "duration_s": 146.6
+      },
+      {
+        "id": "188",
+        "filename": "188.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 9.1,
+        "duration_s": 226.3
+      },
+      {
+        "id": "270",
+        "filename": "270.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.1,
+        "duration_s": 97.3
+      },
+      {
+        "id": "272",
+        "filename": "272.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 4.1,
+        "duration_s": 128.7
+      },
+      {
+        "id": "389",
+        "filename": "389.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.1,
+        "duration_s": 96.0
+      },
+      {
+        "id": "41",
+        "filename": "41.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.8,
+        "duration_s": 120.0
+      },
+      {
+        "id": "466",
+        "filename": "466.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.4,
+        "duration_s": 106.6
+      },
+      {
+        "id": "489",
+        "filename": "489.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.2,
+        "duration_s": 100.6
+      },
+      {
+        "id": "493",
+        "filename": "493.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.1,
+        "duration_s": 97.0
+      },
+      {
+        "id": "50",
+        "filename": "50.mp3",
+        "category": "cinematic-epic",
+        "size_mb": 3.5,
+        "duration_s": 109.8
+      }
+    ]
+  }
+}
